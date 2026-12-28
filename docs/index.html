@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saride Balu | Aspiring Data Scientist</title>
+<meta name="description" content="Portfolio of Saride Balu, MCA graduate, aspiring Data Scientist and Machine Learning enthusiast in Hyderabad, India.">
+<style>
+:root{--bg:#070a14;--panel:#0e1529;--line:#1e2a4a;--text:#e8edf7;--muted:#a3aec4;--accent:#7fb0ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;position:relative}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:
+  radial-gradient(circle at 68% 24%,rgba(58,83,170,.24),transparent 28%),
+  radial-gradient(circle at 18% 68%,rgba(92,42,145,.20),transparent 34%),
+  radial-gradient(circle at 82% 82%,rgba(24,110,145,.13),transparent 26%),
+  linear-gradient(145deg,#02040a 0%,#070816 48%,#03050d 100%);pointer-events:none}
+#network-bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.9;pointer-events:none}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(7,10,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+main,footer{position:relative;z-index:1}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:1.15rem}.logo span{color:var(--accent)}
+.links{display:flex;gap:26px;list-style:none}.links a{color:var(--muted)}.links a:hover{color:var(--accent)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:6px 12px;font:inherit}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;padding-top:88px;padding-bottom:88px}
+h1{font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.08;margin:8px 0 16px}
+.kicker{color:var(--accent);font-weight:600}
+.lead{color:var(--muted);max-width:52ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:10px 20px;font-weight:600;transition:transform .2s,border-color .2s}
+a.btn[href]:hover{transform:translateY(-2px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#07101f}
+.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.facts dt{color:var(--muted);font-size:.82rem}.facts dd{margin-bottom:14px;font-weight:600;overflow-wrap:anywhere}.facts dd:last-child{margin:0}
+section.block{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;margin-bottom:24px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
+h3{margin-bottom:8px}
+.muted{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:16px}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:4px 13px;font-size:.87rem}
+.project{display:flex;flex-direction:column;border-top:3px solid var(--accent);transition:transform .25s}
+.project:hover{transform:translateY(-5px)}
+.project .btns{margin-top:auto;padding-top:22px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);text-align:center;font-size:.9rem}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}.reveal.show{opacity:1;transform:none}
+@media (max-width:760px){
+ #menu{display:block}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:14px;background:var(--bg);padding:18px 20px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}
+ .hero,.grid{grid-template-columns:1fr}
+ .hero{padding-top:52px;padding-bottom:56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="network-bg" aria-hidden="true"></canvas>
+<header>
+<nav class="wrap" aria-label="Main">
+  <a href="#home" class="logo">Saride <span>Balu</span></a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul class="links" id="links">
+    <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<main>
+<div class="wrap hero" id="home">
+  <div>
+    <p class="kicker">Hello, I'm</p>
+    <h1>Saride Balu</h1>
+    <h3>Aspiring Data Scientist | Machine Learning Enthusiast</h3>
+    <p class="lead">MCA graduate building data-driven solutions with Python, SQL, statistics and machine learning.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn" data-link="resume" download>Download Resume</a>
+    </div>
+  </div>
+  <dl class="card facts">
+    <dt>Education</dt><dd>MCA Graduate</dd>
+    <dt>Location</dt><dd>Hyderabad, India</dd>
+    <dt>Focus</dt><dd>Data Science and Machine Learning</dd>
+    <dt>Email</dt><dd><a href="mailto:saridebalutech@gmail.com">saridebalutech@gmail.com</a></dd>
+  </dl>
+</div>
+
+<section class="block reveal" id="about"><div class="wrap">
+  <h2>About Me</h2>
+  <p>I am an MCA graduate from Hyderabad, and my goal is to become a Data Scientist who turns raw data into useful, understandable decisions.</p>
+  <p class="muted" style="margin-top:12px">I have knowledge of Python, SQL, Data Analytics, Statistics, Machine Learning and Generative AI. I want to apply these to real problems, from cleaning and exploring data to building and explaining predictive models.</p>
+</div></section>
+
+<section class="block reveal" id="skills"><div class="wrap">
+  <h2>Technical Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Programming and Data</h3><ul class="tags"><li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li></ul></div>
+    <div class="card"><h3>Statistics and Machine Learning</h3><ul class="tags"><li>Statistics</li><li>Machine Learning</li><li>Scikit-learn</li></ul></div>
+    <div class="card"><h3>Analytics and Visualization</h3><ul class="tags"><li>Matplotlib</li><li>Seaborn</li><li>Power BI</li><li>Excel</li></ul></div>
+    <div class="card"><h3>AI and Tools</h3><ul class="tags"><li>Generative AI</li><li>LLMs</li><li>Git</li><li>GitHub</li></ul></div>
+  </div>
+</div></section>
+
+<section class="block reveal" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card project">
+      <h3>Customer Churn Prediction System</h3>
+      <p class="muted">A classification project designed to identify customers likely to leave, using data exploration, model training and a Streamlit interface.</p>
+      <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Streamlit</li></ul>
+      <div class="btns"><a class="btn" data-link="churnRepo">GitHub</a><a class="btn primary" data-link="churnDemo">Live Demo</a></div>
+    </article>
+    <article class="card project">
+      <h3>House Price Prediction System</h3>
+      <p class="muted">A regression project designed to estimate house prices from property features, using data exploration, model training and a Streamlit interface.</p>
+      <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Streamlit</li></ul>
+      <div class="btns"><a class="btn" data-link="houseRepo">GitHub</a><a class="btn primary" data-link="houseDemo">Live Demo</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="block reveal" id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="card"><h3>Master of Computer Applications (MCA)</h3><p class="muted">Graduate</p></div>
+</div></section>
+
+<section class="block reveal" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="muted">I am open to Data Science and analytics opportunities.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:saridebalutech@gmail.com">Email Me</a>
+    <a class="btn" data-link="github">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/saridebalu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> Saride Balu · Hyderabad, India</div></footer>
+
+<script>
+// Paste your real links between the quotes. Empty links stay disabled.
+// For the resume, put the PDF beside this file and set resume: "resume.pdf".
+const LINKS = {
+  github: "https://github.com/luffy5677",
+  linkedin: "https://www.linkedin.com/in/saridebalu",
+  resume: "",
+  churnRepo: "",
+  churnDemo: "",
+  houseRepo: "",
+  houseDemo: ""
+};
+
+document.querySelectorAll("[data-link]").forEach(a => {
+  const url = LINKS[a.dataset.link];
+  if (url) {
+    a.href = url;
+    if (a.dataset.link !== "resume") { a.target = "_blank"; a.rel = "noopener"; }
+  } else {
+    a.setAttribute("aria-disabled", "true");
+    a.title = "Coming soon";
+  }
+});
+
+const menu = document.getElementById("menu"), list = document.getElementById("links");
+const setMenu = open => { list.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); };
+menu.addEventListener("click", () => setMenu(!list.classList.contains("open")));
+list.addEventListener("click", () => setMenu(false));
+
+const observer = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("show"); observer.unobserve(e.target); }
+}), { threshold: 0.1 });
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const canvas = document.getElementById("network-bg");
+const context = canvas.getContext("2d");
+let pointerX = 0;
+let pointerY = 0;
+let targetX = 0;
+let targetY = 0;
+let spaceStars = [];
+
+const resizeNetwork = () => {
+  const ratio = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = window.innerWidth * ratio;
+  canvas.height = window.innerHeight * ratio;
+  canvas.style.width = window.innerWidth + "px";
+  canvas.style.height = window.innerHeight + "px";
+  context.setTransform(ratio, 0, 0, ratio, 0, 0);
+  spaceStars = Array.from({ length: Math.floor(window.innerWidth * window.innerHeight / 2600) }, (_, index) => ({
+    x: Math.random() * window.innerWidth,
+    y: Math.random() * window.innerHeight,
+    size: index % 41 === 0 ? 1.8 : index % 9 === 0 ? 1.05 : .35 + Math.random() * .55,
+    phase: Math.random() * Math.PI * 2,
+    tint: index % 17 === 0 ? "190,215,255" : index % 29 === 0 ? "255,205,180" : "255,255,255"
+  }));
+};
+
+window.addEventListener("pointermove", event => {
+  targetX = (event.clientX / window.innerWidth - .5) * 2;
+  targetY = (event.clientY / window.innerHeight - .5) * 2;
+});
+
+const rotatePoint = (point, angleX, angleY) => {
+  let { x, y, z } = point;
+  const cosY = Math.cos(angleY), sinY = Math.sin(angleY);
+  const rotatedX = x * cosY - z * sinY;
+  const rotatedZ = x * sinY + z * cosY;
+  x = rotatedX;
+  z = rotatedZ;
+  const cosX = Math.cos(angleX), sinX = Math.sin(angleX);
+  const rotatedY = y * cosX - z * sinX;
+  const rotatedZ2 = y * sinX + z * cosX;
+  return { x, y: rotatedY, z: rotatedZ2 };
+};
+
+const projectPoint = (point, centerX, centerY, radius) => {
+  const perspective = 3.6 / (3.6 - point.z);
+  return { x: centerX + point.x * radius * perspective, y: centerY + point.y * radius * perspective, z: point.z };
+};
+
+const drawCurve = (points, centerX, centerY, radius, angleX, angleY) => {
+  context.beginPath();
+  points.forEach((point, index) => {
+    const rotated = rotatePoint(point, angleX, angleY);
+    const projected = projectPoint(rotated, centerX, centerY, radius);
+    if (index === 0) context.moveTo(projected.x, projected.y);
+    else context.lineTo(projected.x, projected.y);
+  });
+  context.stroke();
+};
+
+let autoRotation = 0;
+const drawNetwork = () => {
+  context.clearRect(0, 0, window.innerWidth, window.innerHeight);
+  const nebula = context.createRadialGradient(window.innerWidth * .68, window.innerHeight * .28, 10,
+    window.innerWidth * .68, window.innerHeight * .28, Math.max(window.innerWidth, window.innerHeight) * .48);
+  nebula.addColorStop(0, "rgba(68,92,180,.16)");
+  nebula.addColorStop(.38, "rgba(72,48,145,.08)");
+  nebula.addColorStop(.72, "rgba(20,74,112,.035)");
+  nebula.addColorStop(1, "rgba(0,0,0,0)");
+  context.fillStyle = nebula;
+  context.fillRect(0, 0, window.innerWidth, window.innerHeight);
+
+  spaceStars.forEach(star => {
+    const twinkle = .42 + (Math.sin(autoRotation * 55 + star.phase) + 1) * .29;
+    context.fillStyle = `rgba(${star.tint},${twinkle})`;
+    context.beginPath();
+    context.arc(star.x, star.y, star.size, 0, Math.PI * 2);
+    context.fill();
+    if (star.size > 1.5) {
+      context.strokeStyle = `rgba(${star.tint},${twinkle * .7})`;
+      context.beginPath();
+      context.moveTo(star.x - 5, star.y);
+      context.lineTo(star.x + 5, star.y);
+      context.moveTo(star.x, star.y - 5);
+      context.lineTo(star.x, star.y + 5);
+      context.stroke();
+    }
+  });
+  pointerX += (targetX - pointerX) * .045;
+  pointerY += (targetY - pointerY) * .045;
+  autoRotation += .0018;
+
+  const mobile = window.innerWidth < 760;
+  const centerX = window.innerWidth * .5 + pointerX * (mobile ? 24 : 48);
+  const centerY = window.innerHeight * .5 + pointerY * (mobile ? 18 : 32);
+  const radius = Math.min(window.innerWidth, window.innerHeight) * (mobile ? .58 : .64);
+  const angleX = -.28 + pointerY * .32;
+  const angleY = autoRotation + pointerX * .38;
+
+  context.lineWidth = 1;
+  context.lineJoin = "round";
+
+  for (let latitude = -60; latitude <= 60; latitude += 20) {
+    context.strokeStyle = "rgba(127,176,255,.38)";
+    const phi = latitude * Math.PI / 180;
+    const ring = [];
+    for (let longitude = 0; longitude <= 360; longitude += 6) {
+      const theta = longitude * Math.PI / 180;
+      ring.push({ x: Math.cos(phi) * Math.cos(theta), y: Math.sin(phi), z: Math.cos(phi) * Math.sin(theta) });
+    }
+    drawCurve(ring, centerX, centerY, radius, angleX, angleY);
+  }
+
+  for (let longitude = 0; longitude < 360; longitude += 30) {
+    const theta = longitude * Math.PI / 180;
+    const meridian = [];
+    for (let latitude = -90; latitude <= 90; latitude += 6) {
+      const phi = latitude * Math.PI / 180;
+      meridian.push({ x: Math.cos(phi) * Math.cos(theta), y: Math.sin(phi), z: Math.cos(phi) * Math.sin(theta) });
+    }
+    context.strokeStyle = "rgba(127,176,255,.34)";
+    drawCurve(meridian, centerX, centerY, radius, angleX, angleY);
+  }
+
+  const nodes = [];
+  for (let latitude = -75; latitude <= 75; latitude += 15) {
+    for (let longitude = 0; longitude < 360; longitude += 18) {
+      const phi = latitude * Math.PI / 180;
+      const theta = longitude * Math.PI / 180;
+      nodes.push({ x: Math.cos(phi) * Math.cos(theta), y: Math.sin(phi), z: Math.cos(phi) * Math.sin(theta) });
+    }
+  }
+  nodes.forEach((point, index) => {
+    const rotated = rotatePoint(point, angleX, angleY);
+    const projected = projectPoint(rotated, centerX, centerY, radius);
+    const twinkle = .72 + Math.sin(autoRotation * 18 + index * 1.7) * .28;
+    context.fillStyle = `rgba(190,215,255,${(.28 + (rotated.z + 1) * .22) * twinkle})`;
+    context.beginPath();
+    context.arc(projected.x, projected.y, 1.8, 0, Math.PI * 2);
+    context.fill();
+    if (index % 3 === 0) {
+      context.strokeStyle = `rgba(190,215,255,${.55 * twinkle})`;
+      context.beginPath();
+      context.moveTo(projected.x - 5.5, projected.y);
+      context.lineTo(projected.x + 5.5, projected.y);
+      context.moveTo(projected.x, projected.y - 5.5);
+      context.lineTo(projected.x, projected.y + 5.5);
+      context.stroke();
+    }
+  });
+
+  for (let i = 0; i < 520; i++) {
+    const theta = (i * 2.399963229728653 + autoRotation * .08) % (Math.PI * 2);
+    const band = (i * 37 % 100) / 100;
+    const distance = radius * (.22 + band * 1.12);
+    const x = centerX + Math.cos(theta) * distance;
+    const y = centerY + Math.sin(theta) * distance * (.72 + (i % 9) * .035);
+    if (x < 0 || x > window.innerWidth || y < 0 || y > window.innerHeight) continue;
+    const twinkle = .35 + (Math.sin(autoRotation * 12 + i * 2.13) + 1) * .32;
+    const size = i % 23 === 0 ? 2.2 : i % 7 === 0 ? 1.35 : i % 3 === 0 ? .85 : .48;
+    context.fillStyle = `rgba(220,235,255,${twinkle})`;
+    context.beginPath();
+    context.arc(x, y, size, 0, Math.PI * 2);
+    context.fill();
+    if (i % 31 === 0) {
+      context.strokeStyle = `rgba(220,235,255,${twinkle * .72})`;
+      context.beginPath();
+      context.moveTo(x - 7, y);
+      context.lineTo(x + 7, y);
+      context.moveTo(x, y - 7);
+      context.lineTo(x, y + 7);
+      context.stroke();
+    }
+  }
+
+  context.strokeStyle = "rgba(127,176,255,.22)";
+  context.beginPath();
+  context.arc(centerX, centerY, radius, 0, Math.PI * 2);
+  context.stroke();
+
+  for (let i = 0; i < 180; i++) {
+    const theta = i / 180 * Math.PI * 2;
+    const x = centerX + Math.cos(theta) * radius;
+    const y = centerY + Math.sin(theta) * radius;
+    const twinkle = .58 + Math.sin(autoRotation * 15 + i) * .32;
+    if (i % 2 === 0) {
+      context.fillStyle = `rgba(225,238,255,${twinkle})`;
+      context.beginPath();
+      context.arc(x, y, i % 8 === 0 ? 2.4 : 1.45, 0, Math.PI * 2);
+      context.fill();
+      context.strokeStyle = `rgba(190,215,255,${twinkle * .72})`;
+      context.beginPath();
+      context.moveTo(x - 6, y);
+      context.lineTo(x + 6, y);
+      context.moveTo(x, y - 6);
+      context.lineTo(x, y + 6);
+      context.stroke();
+    }
+  }
+
+  requestAnimationFrame(drawNetwork);
+};
+
+resizeNetwork();
+drawNetwork();
+window.addEventListener("resize", resizeNetwork);
+</script>
+</body>
+</html>
